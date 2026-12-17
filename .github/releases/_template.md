@@ -36,7 +36,7 @@ Binários para Windows gerados automaticamente pelo CI/CD ⚡
 
 ## 💾 Instaladores
 
-- 🖥️ **Windows (`.msi`)**
+- 🖥️ **Windows (NSIS `.exe`)**
 - 🍎 **macOS (`.dmg`, universal — Intel e Apple Silicon)**
 - 🐧 **Linux (`.deb`, `.rpm`, `.AppImage`)**
 

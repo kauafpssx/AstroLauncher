@@ -66,7 +66,7 @@ jobs:
       matrix:
         include:
           - platform: windows-latest
-            args: '--bundles msi'
+            args: '--bundles nsis'
           - platform: macos-latest
             args: '--target universal-apple-darwin --bundles app,dmg'
           - platform: ubuntu-22.04

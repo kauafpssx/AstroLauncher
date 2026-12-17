@@ -111,7 +111,7 @@ jobs:
       matrix:
         include:
           - platform: windows-latest
-            bundles: msi
+            bundles: nsis
             target: ''
           - platform: macos-latest
             bundles: dmg
@@ -192,7 +192,7 @@ jobs:
         shell: bash
         run: |
           found=$(find src-tauri/target -type f \
-            \( -name "*.msi" -o -name "*.dmg" -o -name "*.deb" -o -name "*.rpm" -o -name "*.AppImage" \) \
+            \( -path "*/bundle/nsis/*.exe" -o -name "*.dmg" -o -name "*.deb" -o -name "*.rpm" -o -name "*.AppImage" \) \
             2>/dev/null | head -1)
           if [ -z "$found" ]; then
             echo "❌ Nenhum instalador gerado" >&2
