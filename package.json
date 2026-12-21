@@ -34,7 +34,7 @@
     "@tiptap/extension-image": "^3.31.3",
     "@tiptap/pm": "^3.31.3",
     "@tiptap/react": "^3.31.3",
-    "@tiptap/starter-kit": "^3.31.3",
+    "@tiptap/starter-kit": "^3.35.2",
     "@tiptap/suggestion": "^3.31.3",
     "@uiw/react-codemirror": "^4.25.11",
     "class-variance-authority": "^0.7.1",
